@@ -1,0 +1,27 @@
+[manifest]
+id = "hm64_recomp_clock_speed_mod"
+version = "1.0.0"
+display_name = "Clock Speed Control"
+description = "Adds a clock speed control for Harvest Moon 64."
+short_description = "Adds a clock speed control for Harvest Moon 64"
+authors = ["SrBananaMan"]
+game_id = "hm64"
+minimum_recomp_version = "1.0.0"
+
+[[manifest.config_options]]
+id = "clock_speed"
+name = "Clock Speed"
+description = "Higher values make the in-game clock advance faster. Lower values make days last longer."
+type = "Number"
+min = 0.0
+max = 4.00
+step = 0.05
+precision = 2
+default = 1.00
+
+[inputs]
+elf_path = "../../build/packages/ClockSpeed/mod.elf"
+mod_filename = "hm64_clock_speed_mod"
+func_reference_syms_file = "../../HarvestMoon64RecompSyms/hm64.us.syms.toml"
+data_reference_syms_files = ["../../HarvestMoon64RecompSyms/hm64.us.datasyms.toml"]
+additional_files = ["thumb.png"]

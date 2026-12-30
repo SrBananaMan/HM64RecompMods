@@ -1,0 +1,7 @@
+{
+    "name": "Skip_Breakfast",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/SrBananaMan/HM64RecompMods",
+    "description": "Skips the automatic breakfast animation in Harvest Moon 64.",
+    "dependencies": []
+}

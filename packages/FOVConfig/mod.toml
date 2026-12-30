@@ -1,0 +1,30 @@
+[manifest]
+id = "hm64_recomp_fov_config_mod"
+version = "1.0.0"
+display_name = "FOV Config"
+description = "Adds an in-game camera FOV slider for adjusting the camera zoom."
+short_description = "Adjust the in-game camera zoom"
+authors = ["SrBananaMan"]
+game_id = "hm64"
+minimum_recomp_version = "1.0.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[[manifest.config_options]]
+id = "camera_fov"
+name = "Camera FOV"
+description = "Adjust the in-game camera zoom. Lower values zoom in; higher values zoom out. The original value is 33."
+type = "Number"
+min = 20
+max = 60
+step = 1
+precision = 0
+default = 33
+
+[inputs]
+elf_path = "../../build/packages/FOVConfig/mod.elf"
+mod_filename = "hm64_recomp_fov_config_mod"
+func_reference_syms_file = "../../HarvestMoon64RecompSyms/hm64.us.syms.toml"
+data_reference_syms_files = ["../../HarvestMoon64RecompSyms/hm64.us.datasyms.toml"]
+additional_files = ["thumb.png"]

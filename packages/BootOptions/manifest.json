@@ -1,0 +1,7 @@
+{
+    "name": "Boot_Options",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/SrBananaMan/HM64RecompMods",
+    "description": "Configurable startup skipping.",
+    "dependencies": []
+}

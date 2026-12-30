@@ -1,0 +1,29 @@
+[manifest]
+id = "hm64_statsdisplay"
+version = "1.0.0"
+display_name = "Stats Display"
+description = """
+Displays Harvest Moon 64 statistics in an on-screen window.
+"""
+short_description = "Harvest Moon 64 stats window"
+authors = ["SrBananaMan"]
+game_id = "hm64"
+minimum_recomp_version = "1.1.1"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[[manifest.config_options]]
+id = "stats_show_menu"
+name = "Show Stats Menu"
+description = "Show or hide the stats window."
+type = "Enum"
+options = ["On", "Off"]
+default = "On"
+
+[inputs]
+elf_path = "../../build/packages/StatsDisplay/mod.elf"
+mod_filename = "hm64_statsdisplay"
+func_reference_syms_file = "../../HarvestMoon64RecompSyms/hm64.us.syms.toml"
+data_reference_syms_files = ["../../HarvestMoon64RecompSyms/hm64.us.datasyms.toml"]
+additional_files = ["thumb.png"]

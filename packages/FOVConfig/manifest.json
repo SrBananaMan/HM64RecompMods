@@ -1,0 +1,7 @@
+{
+    "name": "FOV_Config",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/SrBananaMan/HM64RecompMods",
+    "description": "Adjust the zoom of the camera in-game.",
+    "dependencies": []
+}

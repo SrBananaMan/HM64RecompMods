@@ -1,0 +1,27 @@
+[manifest]
+id = "hm64_recomp_skip_to_title_screen_mod"
+version = "1.0.0"
+display_name = "Boot Options"
+description = "Lets you choose how far to skip the game's boot sequence."
+short_description = "Configurable boot skip options"
+authors = ["SrBananaMan"]
+game_id = "hm64"
+minimum_recomp_version = "1.0.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[[manifest.config_options]]
+id = "skip_target"
+name = "Skip To"
+description = "Chooses how far the game's boot sequence is skipped when starting a new game."
+type = "Enum"
+options = ["Default", "Prologue", "Title Screen", "File Select"]
+default = "File Select"
+
+[inputs]
+elf_path = "../../build/packages/BootOptions/mod.elf"
+mod_filename = "hm64_recomp_skip_to_title_mod"
+func_reference_syms_file = "../../HarvestMoon64RecompSyms/hm64.us.syms.toml"
+data_reference_syms_files = ["../../HarvestMoon64RecompSyms/hm64.us.datasyms.toml"]
+additional_files = ["thumb.png"]

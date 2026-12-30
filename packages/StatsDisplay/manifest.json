@@ -1,0 +1,7 @@
+{
+    "name": "Stats_Display",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/SrBananaMan/HM64RecompMods",
+    "description": "Display a variety of statistics with RecompUI",
+    "dependencies": []
+}

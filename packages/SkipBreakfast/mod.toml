@@ -1,0 +1,20 @@
+[manifest]
+id = "hm64_skip_breakfast"
+version = "1.0.0"
+display_name = "Skip Breakfast"
+description = """
+Skips the breakfast animation at the start of each day."""
+short_description = "Start each day without eating breakfast."
+authors = ["SrBananaMan"]
+game_id = "hm64"
+minimum_recomp_version = "1.0.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[inputs]
+elf_path = "../../build/packages/SkipBreakfast/mod.elf"
+mod_filename = "hm64_skip_breakfast"
+func_reference_syms_file = "../../HarvestMoon64RecompSyms/hm64.us.syms.toml"
+data_reference_syms_files = ["../../HarvestMoon64RecompSyms/hm64.us.datasyms.toml"]
+additional_files = ["thumb.png"]

@@ -1,0 +1,16 @@
+[manifest]
+id = "hm64_auto_reel"
+version = "1.0.0"
+display_name = "Auto Reel"
+description = "Allows you to automatically reel fish in without releasing B."
+short_description = "Automatically reel in fish!"
+authors = ["SrBananaMan"]
+game_id = "hm64"
+minimum_recomp_version = "1.0.0"
+
+[inputs]
+elf_path = "../../build/packages/AutoReel/mod.elf"
+mod_filename = "hm64_recomp_auto_reel"
+func_reference_syms_file = "../../HarvestMoon64RecompSyms/hm64.us.syms.toml"
+data_reference_syms_files = ["../../HarvestMoon64RecompSyms/hm64.us.datasyms.toml"]
+additional_files = ["thumb.png"]
